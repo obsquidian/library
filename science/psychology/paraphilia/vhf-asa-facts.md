@@ -3,11 +3,13 @@
 
 #### ANIMAL SEXUAL ABUSE FACT SHEET
 
+.
 
 **WHAT IS ANIMAL SEXUAL ABUSE?**
 
 Animal sexual abuse, often referred to as bestiality*, is the sexual molestation of an animal by a human. This kind of animal abuse includes a wide range of behaviors such as vaginal, anal, or oral penetration; fondling; oral-genital contact; penetration using an object; and killing or injuring an animal for sexual gratification. Animal sexual abuse may or may not include physical violence other than the sexual violation; and may or may not result in physical injury to the animal. Animal sexual abuse, like rape, is the eroticization of violence, control, and exploitation.
 
+.
 
 **IS ANIMAL SEXUAL ABUSE A PROBLEM TODAY?**
 
@@ -15,6 +17,7 @@ Yes, although we don’t have statistics to tell us how many animals currently a
 
 Evidence that sexual abuse of animals still occurs is readily available. Almost any internet search engine will lead you to very graphic and disturbing material describing and promoting the sexual abuse of animals. Photographs of this abuse are easily accessed by anyone on the internet, even children. And for every photograph shown on the internet, a real animal was abused. Detailed how-to guides for the sexual abuse of animals involving a variety of species can be found on the internet, along with information on laws, animal- transmitted diseases, personal advertisements, “pro-zoophile” resources, and even a model letter for an animal abuser to use to “come-out” to his/her friends and relatives. Many web sites provide links to numerous different pornographic sites that include the sexual abuse of animals. One site provided almost 200 links, and this site alone reports receiving approximately 46,000 visits per day. Investigating and reporting these internet activities has proven difficult—sites are often moved and renamed, and identities are kept secret. Many “zoophiles” or “zoosexuals,” as they refer to themselves, spend hours communicating with other abusers in internet chat rooms where animal sexual abuse is accepted or even promoted, advice is given, and detailed descriptions of abusive activities are shared.
 
+.
 
 **IS IT REALLY ANIMAL ABUSE?**
 
@@ -26,16 +29,19 @@ Bestiality is by nature sexual coercion because animals are incapable of genuine
 
 *Animal sexual abuse may also be referred to as zoophilia, bestiality, zooerasty, or sodomy.
 
+.
 
 **ISN’T ALL THIS ATTENTION ON ANIMAL ABUSE AN INTRUSION ON AN INDIVIDUAL’S PRIVATE SEXUAL CHOICES?**
 
 No. Unlike sexual interactions between consenting adult humans, animal sexual abuse is not simply about an individual’s private sexual choice. As in the case of child sexual abuse and adult rape, animal sexual abuse is an activity in which one party has no choice and cannot consent or refuse. When he/she initiates a sexual activity in which the other partner has no choices and must participate, the sexual abuser of animals leaves the realm of private action.
 
+.
 
 **WHO SEXUALLY ABUSES ANIMALS?**
 
 Although there has been little research to date on animal sexual abuse and its perpetrators, case reports and anecdotal accounts indicate that men are the primary abusers, although women and children may be forced or coerced into sexual acts with animals or may be abusers themselves. Reports indicate a wide age range of abusers. Abusers may feel isolated, insecure, and powerless. They may have difficulty in forming healthy interpersonal relationships with other adult humans and may have experienced neglect, physical abuse or sexual abuse as a child. Some may suffer from mental illness. In a study published in the International Journal of Psychosomatics (Alvarez & Freinhar, 1991), psychiatric patients exhibited a significantly higher prevalence rate (55%) of bestiality than control groups of medical inpatients (10%) and psychiatric staff members (15%).
 
+.
 
 **WHY DO PEOPLE SEXUALLY ABUSE ANIMALS?**
 
@@ -49,58 +55,69 @@ People sexually abuse animals for a variety of reasons. Many abusers fall into o
 
 Any type of animal sexual abuse can involve the use of force and physical violence and may result in the intentional or unintentional death of the animal.
 
+.
 
 **WHAT ANIMALS ARE VICTIMS OF SEXUAL ABUSE?**
 
 Cases of sexual abuse of animals include many species, both domestic and wild. Dogs and horses are the most frequently mentioned targets. Their availability and status as companions may make them likely victims. Dogs may be acquired from free-to-good home advertisements, pet shops, breeders, animal shelters or as strays. Animals who are kept outside, such as dogs, horses, cows, sheep, chickens, may be abused by “fence- jumpers” who trespass to gain access to animal victims. Wildlife in captivity, such as those in roadside zoos, may also be vulnerable to abusers.
 
- 
+.
+
 **IS THERE A CONNECTION BETWEEN ANIMAL SEXUAL ABUSE AND DOMESTIC VIOLENCE, CHILD ABUSE AND OTHER VIOLENT CRIMES?**
 
 The sexual abuse of animals is often linked to the sexual abuse of women and children (Kowal, 1998). This form of domestic violence involves the use of animals for degradation and sexual exploitation of the battered partner. According to Lenore Walker (1979), bestiality may be a part of further tormenting and humiliating the victim. In Walker’s (1984) interviews with battered women, bestiality was mentioned as one of the “unusual sex acts” desired by their partners. In a test group made up of women who had past relationships with battering and nonbattering partners, it was found that this experience occurred with 41% of the battering partners and 5% of the non-battering partners. Child sexual abusers may also sexually abuse animals to enhance, expand or extend the abuse of the genuinely powerless and unsuspecting victim (Adams, 1994). Some case studies of sexual abuse of children include reports of forcing children to interact sexually with animals (Ascione, 1993). A child’s sexual abuse of an animal may be a warning sign that the child is a victim or witness of physical, sexual or emotional abuse.
 
 Research also indicates a connection between animal sexual abuse and other types of violent crimes. According to a 1986 study, forty percent of the perpetrators of sexually motivated homicides who had been sexually abused as children also reported that they had sexually abused animals (Ressler, et al. 1986).
 
+.
 
 **IS ANIMAL SEXUAL ABUSE ILLEGAL?**
 
 Vermont has no law specifically outlawing this activity, however a recent case in Franklin County was successfully prosecuted under the animal cruelty statute.
 
+.
 
 **WHY DON’T ALL STATES HAVE LAWS AGAINST ANIMAL SEXUAL ABUSE?**
 
 Many of the laws that prohibit sexual activities between consenting adults have been repealed by state legislatures because the laws seemed to be no longer relevant to society. Additionally, courts have ruled invalid broad laws covering some sexual practices. These attempts to modernize current societal attitudes in our laws have inadvertently caused animal sexual abuse to be legalized.
 
+.
 
 **WHAT DO MOST OF THE CURRENT LAWS AGAINST ANIMAL SEXUAL ABUSE INCLUDE?**
 
 In general, state bestiality laws prohibit a person from intentionally engaging in any sexual act, penetration or intercourse with the genitalia of an animal.
 
+.
 
 **WHAT TYPES OF PENALTIES EXIST FOR ANIMAL SEXUAL ABUSE?**
 
 Sex with an animal is a felony in five states and a misdemeanor in nineteen. Maximum penalties go as high as a $50,000 in Montana; Massachusetts and Rhode Island may imprison offenders for up to 20 years.
 
+.
 
 **WHAT SHOULD AN ANIMAL SEXUAL ABUSE LAW COVER?**
 
 These laws should be comprehensive enough to protect all animals. In addition to prohibiting sexual acts with animals, these laws should also prohibit 1) coercing anyone to have sex with animals; 2) entering into sexual acts with animals in front of a child; 3) using an object to sexually abuse an animal; 4) videotaping sexual animal abuse; and 5) killing or violently abusing animals for sexual gratification. As part of the sentencing the courts should have the option of requiring the convicted abuser to not reside in a home where animals also reside, not to work or volunteer his or her services in a facility where animals are kept, and to undergo a psychological evaluation and counseling at the abuser’s expense. This language should be in addition to any existing anti-cruelty statutory language.
 
+.
 
 **WON’T A LAW PROHIBITING THIS ACTIVITY BE ANOTHER CASE OF LEGISLATING AN INDIVIDUAL’S PERSONAL LIFE?**
 
 No—this behavior is animal abuse and therefore must be addressed by the law. Furthermore, this activity is not merely “personal” any more than the sexual abuse of children or the rape of adults is merely personal sexual activities.
 
+.
 
 **DON’T STATE ANTICRUELTY STATUTES ALREADY COVER THIS MISTREATMENT?**
 
 In some instances, state law could be applied when animal sexual abuse occurs. However, many statutes contain wording that would only cover sexual abuse if the animal is killed or severely injured making a case of animal abuse difficult to prove. Also, in most states certain animals (such as farm animals, wild animals, animals in laboratories, animals in USDA licensed facilities, or animals belonging to the abuser) are not covered by the anti-cruelty law and therefore would not be covered. And in other states, the cruelty statute only applies to mistreatment of someone else’s animals but doesn’t protect animals from the person who owns them. Especially in this type of case, the owner of the animal is often the abuser.
 
+.
 
 **SHOULD A PROHIBITION ON ANIMAL SEXUAL ABUSE BE INCLUDED IN A LAW THAT ADDRESSES OTHER HUMAN SEXUAL ACTS?**
 
 Not if that law addresses activities not involving animals. Such a law could easily be overturned by the courts as a result of changing attitudes about the other sexual activities covered by the law—without specifically intending to, the court would thereby make sexual molestation of animals legal. As of January 1999, eight states (California, Delaware, Georgia, North Dakota, Utah, and Wisconsin) have laws that address sexual abuse of animals exclusively. Another sixteen states laws lump animal sexual abuse with such activities as having sex with a dead human being or with a minor child. The HSUS suggests that prohibiting language be placed immediately after a state anticruelty statute.
 
+.
 
 **WHY HAS THE HUMANE SOCIETY OF THE UNITED STATES DEVELOPED THIS CAMPAIGN?**
 
@@ -108,11 +125,13 @@ Animal cruelty is the focus of The Humane Society of the United States’ (HSUS)
 
 The HSUS believes that individuals who sexually abuse animals should be held accountable for their actions. Although some abusers may seek help on their own, most will not. The criminal justice system offers an opportunity to intervene in the life of the abuser and to protect future animal victims, as well as possible human victims. In additional to jail time, fines, probation, or other penalties, those convicted of animal sexual abuse should receive a thorough psychological evaluation, and counseling, if appropriate. The HSUS has initiated this campaign in order to educate the public and legislators about the serious nature of animal sexual abuse.
 
+.
 
 **WHAT IS THE HUMANE SOCIETY OF THE UNITED STATES DOING ABOUT THIS PROBLEM?**
 
 As part of its First Strike® Campaign against animal abuse and human violence, The HSUS is launching an effort to enact laws prohibiting animal sexual abuse in the states that don’t have such laws. We are also urging those states that do have laws against animal sexual abuse to strengthen them. The HSUS is also working to educate the public and professionals in law enforcement, animal shelters, and the mental health field about the serious nature of animal sexual abuse and what they can do to stop it.
 
+.
 
 **WHAT CAN I DO?**
 
